@@ -26,6 +26,7 @@ export let data =
         "Performed balancing through theory and playtest to ensure smooth progression."
     ],
     videos: [
+        "https://www.youtube.com/embed/z5W6XEnD8sA"
     ],
     screenshots: [
         "/data/luckyemily/screenshot1.png",
